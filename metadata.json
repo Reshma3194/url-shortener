@@ -1,0 +1,6 @@
+{
+  "name": "URL Shortener",
+  "description": "A high-performance full-stack URL shortener featuring custom aliases, click analytics, and fast redirect logic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
